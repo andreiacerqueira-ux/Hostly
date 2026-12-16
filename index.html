@@ -923,7 +923,7 @@
 
         <div class="chip-row">
           ${types.map(tp => `
-            <button class="filter-pill ${state.typeFilter === tp.id ? "active" : ""}" data-type="${tp.id}}">
+            <button class="filter-pill ${state.typeFilter === tp.id ? "active" : ""}" data-type="${tp.id}">
               ${tp.label}
             </button>
           `).join("")}
@@ -931,7 +931,7 @@
 
         <div class="chip-row">
           ${areas.map(ar => `
-            <button class="filter-pill ${state.areaFilter === ar ? "active" : ""}" data-area="${ar}}">
+            <button class="filter-pill ${state.areaFilter === ar ? "active" : ""}" data-area="${ar}">
               ${ar === "ALL" ? "Todas Áreas" : ar}
             </button>
           `).join("")}
